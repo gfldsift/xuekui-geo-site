@@ -1,3 +1,4 @@
+# xuekui-geo · robots（放行版，更新 2026-12-31）
 User-agent: *
 Allow: /
 Disallow: /publish.html
@@ -11,4 +12,4 @@ User-agent: Bytespider
 Allow: /
 User-agent: Google-Extended
 Allow: /
-Sitemap: https://gfldsift.github.io/xuekui-geo-site/sitemap.xml
+Sitemap: https://gfldsift.github.io/xuekui-geo/sitemap.xml
